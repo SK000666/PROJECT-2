@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Nest Technologies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.txt">
+    <style>
+        body {
+            background-color: #ecf0f1;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        .main-section {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .main-section h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .timeline-section {
+            padding: 4rem 0;
+        }
+        .timeline-section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+            text-align: center;
+        }
+        .accordion {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .accordion-button {
+            background-color: #f8f9fa;
+            border: none;
+            padding: 1.5rem;
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #3498db;
+            color: white;
+            box-shadow: inset 0 -1px 0 rgba(0,0,0,0.1);
+        }
+        .accordion-button:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+        }
+        .accordion-button:hover {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+        }
+        .accordion-button:not(.collapsed):hover {
+            background-color: #2980b9;
+            color: white;
+        }
+        .accordion-body {
+            background-color: white;
+            border-top: 1px solid #dee2e6;
+            padding: 2rem;
+            color: #555;
+            line-height: 1.8;
+        }
+        .timeline-item-title {
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .timeline-item-date {
+            color: #3498db;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+        .timeline-item-description {
+            color: #555;
+            margin-bottom: 1rem;
+        }
+        .timeline-item-highlight {
+            background-color: #ecf0f1;
+            border-left: 4px solid #3498db;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 4px;
+        }
+        footer {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        color: white;
+        padding: 3rem 0 0;
+        margin-top: 3rem;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+    footer a {
+        color: #ecf0f1;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    footer a:hover {
+        color: #3498db;
+    }
+    .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background-color: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        margin: 0 10px;
+        transition: all 0.3s ease;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .social-links a:hover {
+        background-color: #3498db;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+    }
+    .footer-section h5 {
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+    }
+    .footer-section ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .footer-section ul li {
+        margin-bottom: 0.8rem;
+    }
+    .footer-section ul li a {
+        font-size: 0.95rem;
+    }
+    .copyright {
+        border-top: 1px solid rgba(255,255,255,0.1);
+        margin-top: 2.5rem;
+        padding: 1.5rem 0;
+        text-align: center;
+        font-size: 0.85rem;
+        background-color: rgba(0,0,0,0.1);
+    }
+    .copyright p {
+        margin: 0;
+    }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="home.html">
+      <img src="./Group-82 (1).png" alt="Logo" width="300">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            ABOUT US
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="about.html">About us</a></li>
+            <li><a class="dropdown-item" href="timeline.html">Timeline</a></li>
+          </ul>
+        </li>
+                <li class="nav-item">
+          <a class="nav-link" href="industries.html">INDUSTRIES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">CONTACT US</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="main-section">
+  <div class="container">
+    <h1>Company Timeline</h1>
+    <p>Our Journey and Key Milestones</p>
+  </div>
+</div>
+
+<main>
+  <div class="container timeline-section">
+    <h2>Nest Technologies Growth Journey</h2>
+    
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        
+        <div class="accordion accordion-flush" id="timelineAccordion">
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2010">
+                2010 - Company Foundation
+              </button>
+            </h2>
+            <div id="collapse2010" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">Founded in 2010</div>
+                <div class="timeline-item-description">
+                  Nest Technologies was established with a vision to provide innovative technology solutions to enterprises. Our founding team brought together over 15 years of combined experience in enterprise software development and IT consulting.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Key Milestone:</strong> Opened first office with a team of 5 core engineers.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2012">
+                2012 - First Major Client
+              </button>
+            </h2>
+            <div id="collapse2012" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">Q2 2012</div>
+                <div class="timeline-item-description">
+                  Signed our first major banking client, which became a long-term partnership. This success established our credibility in the financial services sector and led to the development of our flagship banking solutions suite.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Key Milestone:</strong> Completed first enterprise deployment for a major banking institution.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2015">
+                2015 - Expansion & Growth
+              </button>
+            </h2>
+            <div id="collapse2015" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">2015</div>
+                <div class="timeline-item-description">
+                  Expanded operations with additional offices in major cities. Team grew to 50+ employees. Launched cloud services division to meet growing market demand for cloud infrastructure and managed services.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Key Milestone:</strong> Achieved 50+ team members and expanded into cloud services market.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2018">
+                2018 - Healthcare & Security
+              </button>
+            </h2>
+            <div id="collapse2018" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">2018</div>
+                <div class="timeline-item-description">
+                  Entered healthcare sector with HIPAA-compliant solutions. Established dedicated cybersecurity division to address growing security threats. Reached 100+ team members and 200+ active clients across multiple industries.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Key Milestone:</strong> Launched healthcare IT solutions and cybersecurity services division.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2021">
+                2021 - Digital Transformation Leader
+              </button>
+            </h2>
+            <div id="collapse2021" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">2021</div>
+                <div class="timeline-item-description">
+                  Recognized as a leader in digital transformation solutions. Expanded client base to 350+ organizations worldwide. Launched AI and machine learning services to enhance our solution offerings and help clients leverage advanced analytics.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Key Milestone:</strong> Reached 350+ clients globally and launched AI/ML services.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2023">
+                2023 - Global Recognition
+              </button>
+            </h2>
+            <div id="collapse2023" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">2023-Present</div>
+                <div class="timeline-item-description">
+                  Achieved 500+ satisfied clients across 20+ countries. Recognized by industry analysts as a top-tier technology service provider. Expanded team to 150+ professionals with expertise in cloud, security, banking, and healthcare solutions.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Key Milestone:</strong> 500+ global clients, 150+ team members, and industry recognition.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2025">
+                2025 - Future Vision
+              </button>
+            </h2>
+            <div id="collapse2025" class="accordion-collapse collapse" data-bs-parent="#timelineAccordion">
+              <div class="accordion-body">
+                <div class="timeline-item-date">2025 & Beyond</div>
+                <div class="timeline-item-description">
+                  Continuing our growth trajectory with focus on emerging technologies including blockchain integration, quantum-ready security solutions, and advanced automation. Committed to supporting digital transformation across all industries while maintaining our core values of innovation, reliability, and customer success.
+                </div>
+                <div class="timeline-item-highlight">
+                  <strong>Vision:</strong> Become the trusted global leader in enterprise digital transformation and technology solutions.
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 footer-section">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Industries</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-md-3 footer-section text-center">
+        <h5>Follow Us</h5>
+        <div class="social-links">
+          <a href="https://facebook.com" title="Facebook" target="_blank">f</a>
+          <a href="https://twitter.com" title="Twitter" target="_blank">𝕏</a>
+          <a href="https://linkedin.com" title="LinkedIn" target="_blank">in</a>
+          <a href="https://instagram.com" title="Instagram" target="_blank">📷</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 Nest Technologies. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

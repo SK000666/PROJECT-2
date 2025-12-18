@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home-Nest</title>
+    <style>
+        body {
+            background-color: #ecf0f1;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        .hero-section h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .hero-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .info-section {
+            padding: 4rem 0;
+        }
+        .info-section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            text-align: center;
+        }
+        .info-card {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        .info-card h4 {
+            color: #2c3e50;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        .info-card p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+        .info-card ul {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+        .info-card li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+        .cta-buttons {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        footer {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        color: white;
+        padding: 3rem 0 0;
+        margin-top: 3rem;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+    footer a {
+        color: #ecf0f1;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    footer a:hover {
+        color: #3498db;
+    }
+    .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background-color: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        margin: 0 10px;
+        transition: all 0.3s ease;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .social-links a:hover {
+        background-color: #3498db;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+    }
+    .footer-section h5 {
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+    }
+    .footer-section ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .footer-section ul li {
+        margin-bottom: 0.8rem;
+    }
+    .footer-section ul li a {
+        font-size: 0.95rem;
+    }
+    .copyright {
+        border-top: 1px solid rgba(255,255,255,0.1);
+        margin-top: 2.5rem;
+        padding: 1.5rem 0;
+        text-align: center;
+        font-size: 0.85rem;
+        background-color: rgba(0,0,0,0.1);
+    }
+    .copyright p {
+        margin: 0;
+    }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand" href="home.html">
+      <img src="./Group-82 (1).png" alt="Logo" width="300">
+    </a>
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            ABOUT US
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="about.html">About us</a></li>
+            <li><a class="dropdown-item" href="timeline.html">Timeline</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="industries.html">INDUSTRIES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">CONTACT US</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="hero-section">
+  <div class="container">
+    <h1>Welcome to Nest Technologies</h1>
+    <p>Your Trusted Partner in Enterprise Solutions</p>
+  </div>
+</div>
+
+<main>
+  <div class="container info-section">
+    <h2>About Nest Technologies</h2>
+    
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        
+        <div class="info-card">
+          <h4>Who We Are</h4>
+          <p>
+            Nest Technologies is a leading provider of enterprise technology solutions with over a decade of industry experience. We deliver innovative cloud services, cybersecurity solutions, and industry-specific applications to organizations worldwide. With more than 500 satisfied clients across banking, healthcare, and other sectors, we have established ourselves as a trusted technology partner.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h4>Our Mission</h4>
+          <p>
+            To empower organizations with transformative technology solutions that drive growth, enhance security, and optimize operational efficiency. We are committed to delivering exceptional value through innovation, reliability, and outstanding customer support.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h4>What We Offer</h4>
+          <p>
+            We provide comprehensive technology solutions designed to meet the diverse needs of modern enterprises:
+          </p>
+          <ul>
+            <li><strong>Cloud Services</strong> - Scalable, secure infrastructure with 99.9% uptime guarantee</li>
+            <li><strong>Cyber Security</strong> - Advanced threat protection and security management solutions</li>
+            <li><strong>Banking Solutions</strong> - Specialized fintech applications for financial institutions</li>
+            <li><strong>Healthcare IT</strong> - HIPAA-compliant healthcare management and operations systems</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h4>Why Choose Nest Technologies?</h4>
+          <p>
+            We combine industry expertise with cutting-edge technology to deliver measurable results. Our dedicated team provides 24/7 customer support, maintains industry-leading security standards, and offers tailored solutions for businesses of all sizes. We are your trusted partner for digital transformation and business growth.
+          </p>
+        </div>
+
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn btn-primary btn-lg">Get in Touch</a>
+          <a href="about.html" class="btn btn-outline-primary btn-lg">Learn More About Us</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 footer-section">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 footer-section text-center">
+        <h5>Follow Us</h5>
+        <div class="social-links">
+          <a href="https://facebook.com" title="Facebook" target="_blank">f</a>
+          <a href="https://twitter.com" title="Twitter" target="_blank">𝕏</a>
+          <a href="https://linkedin.com" title="LinkedIn" target="_blank">in</a>
+          <a href="https://instagram.com" title="Instagram" target="_blank">📷</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 Nest Technologies. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

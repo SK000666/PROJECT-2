@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Nest Technologies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .main-section {
+            background-color: #2c3e50;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        .main-section h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .main-section p {
+            font-size: 1.2rem;
+        }
+        .main-section {
+            padding: 4rem 0;
+        }
+        .about-section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+        }
+        .about-section p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+        .value-card {
+            background: white;
+            border: 1px solid #ecf0f1;
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+        .value-card h4 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        .value-card p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        .team-section {
+            padding: 4rem 0;
+            background-color: #f9f9f9;
+        }
+        .team-member {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid #2c3e50;
+        }
+        .team-member h5 {
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        .team-member p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        .milestone {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 8px;
+            background: white;
+            border: 1px solid #ecf0f1;
+        }
+        .milestone h3 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #3498db;
+            margin-bottom: 0.5rem;
+        }
+        .milestone p {
+            color: #666;
+            font-size: 1rem;
+        }
+        footer {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        color: white;
+        padding: 3rem 0 0;
+        margin-top: 3rem;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+    footer a {
+        color: #ecf0f1;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    footer a:hover {
+        color: #3498db;
+    }
+    .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background-color: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        margin: 0 10px;
+        transition: all 0.3s ease;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .social-links a:hover {
+        background-color: #3498db;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+    }
+    .footer-section h5 {
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+    }
+    .footer-section ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .footer-section ul li {
+        margin-bottom: 0.8rem;
+    }
+    .footer-section ul li a {
+        font-size: 0.95rem;
+    }
+    .copyright {
+        border-top: 1px solid rgba(255,255,255,0.1);
+        margin-top: 2.5rem;
+        padding: 1.5rem 0;
+        text-align: center;
+        font-size: 0.85rem;
+        background-color: rgba(0,0,0,0.1);
+    }
+    .copyright p {
+        margin: 0;
+    }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="home.html">
+      <img src="./Group-82 (1).png" alt="Logo" width="300">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            ABOUT US
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="about.html">About us</a></li>
+            <li><a class="dropdown-item" href="timeline.html">Timeline</a></li>
+          </ul>
+        </li>
+                <li class="nav-item">
+          <a class="nav-link" href="industries.html">INDUSTRIES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">CONTACT US</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="main-section">
+  <div class="container">
+    <h1>About Nest Technologies</h1>
+    <p>Pioneering Innovation in Enterprise Solutions Since 2015</p>
+  </div>
+</div>
+
+<main>
+  <div class="container about-section">
+    <h2>Our Story</h2>
+    <p>
+      Nest Technologies was founded in 2015 with a vision to revolutionize enterprise solutions through cutting-edge technology and customer-centric innovation. What started as a small team of passionate technologists has grown into a leading provider of cloud services, cybersecurity, and industry-specific solutions.
+    </p>
+    <p>
+      Our journey has been marked by continuous innovation, strategic partnerships, and a commitment to delivering exceptional value to our clients across banking, healthcare, and beyond. We pride ourselves on our ability to adapt to emerging technologies and market demands while maintaining the highest standards of service quality.
+    </p>
+  </div>
+
+  <div class="container about-section">
+    <div class="row">
+      <div class="col-md-6">
+        <h3>Our Mission</h3>
+        <p>
+          To empower organizations with transformative technology solutions that drive growth, enhance security, and optimize operational efficiency across all industries.
+        </p>
+      </div>
+      <div class="col-md-6">
+        <h3>Our Vision</h3>
+        <p>
+          To be the trusted global leader in enterprise technology, recognized for our innovation, reliability, and unwavering commitment to customer success.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container about-section">
+    <h2>Our Core Values</h2>
+    <div class="values-container">
+      <div class="value-card">
+        <h4>Innovation</h4>
+        <p>We continuously push the boundaries of technology to deliver forward-thinking solutions that address tomorrow's challenges today.</p>
+      </div>
+      <div class="value-card">
+        <h4>Excellence</h4>
+        <p>We are committed to the highest standards of quality, reliability, and performance in everything we do.</p>
+      </div>
+      <div class="value-card">
+        <h4>Integrity</h4>
+        <p>We conduct our business with honesty, transparency, and ethical practices that build trust with our clients and partners.</p>
+      </div>
+      <div class="value-card">
+        <h4>Customer Focus</h4>
+        <p>Our clients' success is our success. We prioritize understanding and exceeding their expectations at every opportunity.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container about-section">
+    <h2>Key Milestones</h2>
+    <div class="row mt-4">
+      <div class="col-md-3">
+        <div class="milestone">
+          <h3>500+</h3>
+          <p>Enterprise Clients</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="milestone">
+          <h3>1000+</h3>
+          <p>Team Members</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="milestone">
+          <h3>50+</h3>
+          <p>Global Offices</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="milestone">
+          <h3>98%</h3>
+          <p>Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="team-section">
+    <div class="container about-section">
+      <h2 style="color: #2c3e50;">Leadership Team</h2>
+      <div class="row">
+        <div class="col-md-6 col-lg-3">
+          <div class="team-member">
+            <div style="width: 150px; height: 150px; background: #d0d0d0; border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 50px;">👤</div>
+            <h5>John Smith</h5>
+            <p>Chief Executive Officer</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="team-member">
+            <div style="width: 150px; height: 150px; background: #d0d0d0; border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 50px;">👤</div>
+            <h5>Sarah Johnson</h5>
+            <p>Chief Technology Officer</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="team-member">
+            <div style="width: 150px; height: 150px; background: #d0d0d0; border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 50px;">👤</div>
+            <h5>Michael Chen</h5>
+            <p>Chief Operating Officer</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="team-member">
+            <div style="width: 150px; height: 150px; background: #d0d0d0; border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 50px;">👤</div>
+            <h5>Emily Rodriguez</h5>
+            <p>Chief Financial Officer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 footer-section">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Industries</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 footer-section text-center">
+        <h5>Follow Us</h5>
+        <div class="social-links">
+          <a href="https://facebook.com" title="Facebook" target="_blank">f</a>
+          <a href="https://twitter.com" title="Twitter" target="_blank">𝕏</a>
+          <a href="https://linkedin.com" title="LinkedIn" target="_blank">in</a>
+          <a href="https://instagram.com" title="Instagram" target="_blank">📷</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 Nest Technologies. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
